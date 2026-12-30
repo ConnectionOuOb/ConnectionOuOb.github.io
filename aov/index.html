@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>AOV</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;min-block-size:100dvh;background:#ffc31f;color:#1b1500;font:1rem/1.6 system-ui,-apple-system,"Segoe UI","Microsoft JhengHei UI","PingFang TC","Noto Sans TC",sans-serif}
+main{padding:clamp(2.5rem,12vh,8rem) clamp(1.25rem,6vw,5rem) 2rem;max-inline-size:40rem}
+h1{margin:0 0 1.75rem;font-size:clamp(3rem,12vw,6rem);line-height:1;font-weight:800;letter-spacing:-.02em}
+label{display:block;font-weight:700;margin-block-end:.35rem}
+.row{display:flex;flex-wrap:wrap;gap:.6rem;max-inline-size:28rem}
+.box{flex:1 1 14rem;display:flex;background:#fff;border:2px solid #1b1500;border-radius:8px}
+.box:focus-within{outline:3px solid #1b1500;outline-offset:2px}
+input{flex:1;min-inline-size:0;font:inherit;font-size:1.125rem;min-block-size:3rem;padding:.25rem .85rem;border:0;background:none;color:#1b1500;outline:none}
+button{font:inherit;font-weight:700;min-block-size:3rem;cursor:pointer;color:inherit}
+#eye{border:0;background:none;padding-inline:.85rem;font-size:.9375rem;font-weight:400;text-decoration:underline;text-underline-offset:.2em}
+#go{border:2px solid #1b1500;border-radius:8px;background:#1b1500;color:#ffc31f;padding-inline:1.5rem;min-inline-size:7.5rem}
+#go[aria-disabled=true]{opacity:.7;cursor:progress}
+button:focus-visible{outline:3px solid #1b1500;outline-offset:2px}
+#msg{min-block-size:1.6rem;margin:.6rem 0 0;font-weight:700}
+.wait form{visibility:hidden}
+</style>
+</head>
+<body class="wait">
+<main>
+  <h1>AOV</h1>
+  <form method="post" id="f">
+    <label for="current-password">密碼</label>
+    <div class="row">
+      <div class="box">
+        <input type="password" id="current-password" name="password" autocomplete="current-password" autocapitalize="none" autocorrect="off" spellcheck="false" enterkeyhint="go" aria-describedby="msg" required>
+        <button type="button" id="eye" aria-pressed="false" aria-label="顯示密碼">顯示</button>
+      </div>
+      <button type="submit" id="go">開啟</button>
+    </div>
+    <p id="msg" role="status"></p>
+  </form>
+  <noscript><p>這個頁面需要開啟 JavaScript。</p></noscript>
+</main>
+<script type="module">
+const P = {"iter": 2000000, "salt": "wr2o8WFGfM8+OW/pVlfaEA==", "iv": "qCPBXyiFxwP73GOG", "data": "DNoZQs28FcVa35Zma8YE1QQkCcx86T9ee3MZ+BCNGh1nFLc+RtwQFWBOt+mjlSsmp/FInbvkymwhUyDgsE3WcwdUzBrkf4oUCQ9QGC4pFkS2lxEtd+YG49l4LeeNoNNwboujmP0qoimi6AoJvtrn8AXskmhrs0RrIyGnnmtc/ZcXcCbloswystCRV7q2aczeu6blUseeJiJS+Ad7lInQGhM5vRqFqgUXl63H3G5Dfx+RBzKP0hZhqk/NO9XBRaqKnjccuoGY9QlvosCepvVI+l2oukasWYpkmuacM4/d6EHO/Xo4BKrExZGabSknkQLCYQ3sKH/nmVvD4cdMm6qKkKvzRuAuVUrjBsdk6B6Hy+8VVh1uhOzdAFc84OSKJyLLU0cAPkunNolAX0WLDzGt31MQTe5fX+g9V68rLv3yfP3b9mzcm1z6vngO2pcAfvICpjVdsgHRAnp+tFGUPca8a4pgrfKQoWvQVG+st9CDjO1Trosb5pinsbz4I+qe71geEqFbBAaRCBGFXEgVo/fP+w/24RZbCApAOEyrYy1J+E935s7JzfgvVeNa/fB/9luhv/xNOhAYvEk78ReFJURfGhtlrGeytP31D9E9zgiuDFKQAWpAkH7MzTKp+73yRTWsisCO1N3LI7jUHCCdf/5SP57Z5ZkFVM4GrX9rRCFK3+r6Sbz78zUcZWUkcH7uhbxkjwhtxoD0BGmGmSf7xA/C4QolROvJkCeiM0fBU9RLnQPfBH7kiLrhIhvlTIg1Kxe7pnGDBz9mLJQBRVptfCTvMl3bHyEbWlhkwPyRv094BveDyhUdtmjYu661+6zIPeo7s46p0xtWyplPeP8MIj7DVEg2iAH0krNGtnfFNH8CsCaJmLhbIuYcJ3TR7+kvmJDYh/vOP1ICeeB6s7hE+Vvx+QZ7Tuk2zPL9u6jlLuMtL+RpZ/e2rHF3Z5qnh3Nl0BaQeHDnoVkIYFvgkwxUTgTOO1fTNtEI1TUgGjGRHcWOl1vvBn2LVJ4eoeIWIkK8hQlFxo7UApdNSQhX/1sbGjoK4ZD1PvgbhEOQNaidiE2SvMLvFb56r05TPV0OtjAVGh9zA7Nm1yWBzbtN8ZgUmNOYX3ZY6m9wpAyV8ko/qDnUVovsqHXPQc8fp69D3CT+dGJkadvmzvDjRFBMNPr93HsKCjFIiL5dgTe4L6I0pBeP1VDBrSAjT5AujHT03PN6iO/Zt7TOkYn1RWF+QOwmV32Hh8ARoGw91MFo7dMQZCu1RfQ2V8EJP4xjaSRLKUfMC6Qv7gmub+U5iYesqYllzCHk70jrp1uP8/UkiU+vKFe+Lq2FBCoHUXF7iP06LG16jMezuDNmslhR3wATET6j8xqGf8fzJHOPwck2NlyT2zoug3ilYqzHrEnaPrIiwIxrklTQBIbijrl+eZWeeFdeaCw5ImD/PP6I8HELnQPHAv+i1mCmLNROgU+DMuhLt4fEahSJ5H0WT6afeA0fMU0puTq/uF9GRTKyFNE53FKZD9cwmtsr0rg0Wzs6oHIo8Dal7V4QV32fH8LsuMQppPFIBPOEQL6XyFgKLekm5y3yycrv00Y0YsTGJzlwXa9La1tTnGVkHxNfdQ8="};
+const $ = id => document.getElementById(id), pw = $("current-password"), go = $("go"), msg = $("msg");
+const bytes = s => Uint8Array.from(atob(s), c => c.charCodeAt(0)), KEY = "aov:" + P.salt;
+const say = t => { msg.textContent = t; };
+let store; try { store = sessionStorage; store.getItem(KEY); } catch { store = null; }
+
+async function derive(text) {
+  const base = await crypto.subtle.importKey("raw", new TextEncoder().encode(text), "PBKDF2", false, ["deriveBits"]);
+  return new Uint8Array(await crypto.subtle.deriveBits({ name: "PBKDF2", hash: "SHA-256", salt: bytes(P.salt), iterations: P.iter }, base, 256));
+}
+async function open(raw) {
+  const k = await crypto.subtle.importKey("raw", raw, "AES-GCM", false, ["decrypt"]);
+  const zip = await crypto.subtle.decrypt({ name: "AES-GCM", iv: bytes(P.iv) }, k, bytes(P.data));
+  const page = await new Response(new Blob([zip]).stream().pipeThrough(new DecompressionStream("gzip"))).text();
+  try { store?.setItem(KEY, btoa(String.fromCharCode(...raw))); } catch {}
+  document.open(); document.write(page); document.close();
+}
+const ask = () => { document.body.classList.remove("wait"); pw.focus(); };
+
+if (!globalThis.crypto?.subtle) { document.body.classList.remove("wait"); say("請用 https 開頭的網址開啟。"); }
+else {
+  /* 同一個分頁裡輸入過一次，換隊伍就不用再輸入 */
+  const saved = store?.getItem(KEY);
+  if (saved) open(bytes(saved)).catch(() => { store.removeItem(KEY); ask(); }); else ask();
+}
+$("eye").addEventListener("click", e => {
+  const on = pw.type === "password"; pw.type = on ? "text" : "password";
+  e.currentTarget.setAttribute("aria-pressed", on); e.currentTarget.textContent = on ? "隱藏" : "顯示";
+});
+pw.addEventListener("input", () => { pw.removeAttribute("aria-invalid"); say(""); });
+let busy = false;
+$("f").addEventListener("submit", async e => {
+  e.preventDefault();
+  if (busy || !globalThis.crypto?.subtle) return;
+  busy = true; go.setAttribute("aria-disabled", "true"); go.textContent = "開啟中";
+  try { await open(await derive(pw.value.trim())); }
+  catch (err) {
+    busy = false; go.removeAttribute("aria-disabled"); go.textContent = "開啟";
+    const wrong = err.name === "OperationError";
+    say(wrong ? "密碼不對，請確認大小寫後再試一次。" : "這個瀏覽器打不開，請更新瀏覽器或換一個。");
+    if (wrong) { pw.setAttribute("aria-invalid", "true"); pw.focus(); pw.select(); }
+  }
+});
+</script>
+</body>
+</html>
