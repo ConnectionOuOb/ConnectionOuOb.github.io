@@ -1,389 +1,359 @@
 <!DOCTYPE html>
-<html lang="zh-TW" data-theme="dark">
-
+<html lang="zh-Hant" data-theme="light">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Connection Lee 的個人專案展示 — 分子視覺化、經典圖譜、工具與競賽作品">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Connection Lee — portfolio of molecular visualization, classical Chinese text maps, tools, and competition work.">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; base-uri 'self'; form-action 'none'; frame-ancestors 'none'; object-src 'none'">
   <title>ConnectionOuOb — Side Projects</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="canonical" href="https://connectionouob.github.io/">
+  <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="./assets/style.css">
-</head>
-
-<body>
-  <div class="page-backdrop" aria-hidden="true"></div>
-  <div class="ambient-orb ambient-orb--one" aria-hidden="true"></div>
-  <div class="ambient-orb ambient-orb--two" aria-hidden="true"></div>
-
-  <div class="sidebar-overlay" id="sidebar-overlay" aria-hidden="true"></div>
-
-  <div class="app">
-    <aside class="sidebar" id="sidebar">
-      <div class="brand glass-panel">
-        <div class="brand__avatar" aria-hidden="true">C</div>
-        <h1 class="brand__name">Connection Lee</h1>
-        <p class="brand__tagline">NYCU DBT → NYCU IBSB<br>Lionic Corp. · Hsinchu</p>
-      </div>
-
-      <nav class="nav-tabs glass-panel" role="tablist" aria-label="專案分類">
-        <button class="nav-tab is-active" role="tab" data-tab="personal" aria-selected="true">
-          <span class="nav-tab__icon" aria-hidden="true">⚗️</span>
-          個人專案
-        </button>
-        <button class="nav-tab" role="tab" data-tab="classics" aria-selected="false">
-          <span class="nav-tab__icon" aria-hidden="true">📜</span>
-          經典圖譜
-        </button>
-        <button class="nav-tab" role="tab" data-tab="tools" aria-selected="false">
-          <span class="nav-tab__icon" aria-hidden="true">🔬</span>
-          工具與研究
-        </button>
-        <button class="nav-tab" role="tab" data-tab="competition" aria-selected="false">
-          <span class="nav-tab__icon" aria-hidden="true">🏆</span>
-          競賽作品
-        </button>
-        <button class="nav-tab" role="tab" data-tab="links" aria-selected="false">
-          <span class="nav-tab__icon" aria-hidden="true">🔗</span>
-          外部連結
-        </button>
-      </nav>
-
-      <div class="sidebar-footer glass-panel">
-        <button class="theme-toggle" id="theme-toggle" type="button" aria-label="切換至亮色模式">
-          <span>光暗模式</span>
-          <span class="theme-toggle__track" aria-hidden="true">
-            <span class="theme-toggle__thumb"></span>
-          </span>
-        </button>
-        <a class="sidebar-link" href="https://github.com/ConnectionOuOb" target="_blank" rel="noopener">GitHub Profile</a>
-      </div>
-    </aside>
-
-    <main class="main">
-      <header class="main-header glass-panel">
-        <p class="main-header__eyebrow" id="panel-eyebrow">Projects</p>
-        <h2 class="main-header__title" id="panel-title">個人專案</h2>
-        <p class="main-header__desc" id="panel-desc">分子視覺化、履歷生成、蛋白質代理等原創應用與工具。</p>
-      </header>
-
-      <div class="tab-panels">
-        <!-- 個人專案 -->
-        <section class="tab-panel is-active" data-panel="personal" role="tabpanel">
-          <div class="project-grid">
-            <article class="project-card">
-              <div class="project-card__top">
-                <h3 class="project-card__title">Flutter Molecule</h3>
-                <span class="project-card__lang">Dart</span>
-              </div>
-              <p class="project-card__desc">以 Flutter 打造的蛋白質／分子結構 3D 檢視器。</p>
-              <div class="project-card__links">
-                <a class="chip" href="https://github.com/ConnectionOuOb/FlutterMol" target="_blank" rel="noopener">GitHub</a>
-                <a class="chip" href="./FlutterMol/">Demo</a>
-              </div>
-            </article>
-
-            <article class="project-card">
-              <div class="project-card__top">
-                <h3 class="project-card__title">Resume Generator</h3>
-                <span class="project-card__lang">JS</span>
-              </div>
-              <p class="project-card__desc">自動化生成履歷的 Web 工具。</p>
-              <div class="project-card__links">
-                <a class="chip" href="https://github.com/ConnectionOuOb/Resume_Generator" target="_blank" rel="noopener">GitHub</a>
-                <a class="chip" href="./resume-generator/">Demo</a>
-              </div>
-            </article>
-
-            <article class="project-card">
-              <div class="project-card__top">
-                <h3 class="project-card__title">Protein Agent</h3>
-                <span class="project-card__lang">Flutter</span>
-              </div>
-              <p class="project-card__desc">蛋白質結構分析與互動代理應用。</p>
-              <div class="project-card__links">
-                <a class="chip" href="https://github.com/ConnectionOuOb/ProteinAgent" target="_blank" rel="noopener">GitHub</a>
-                <a class="chip" href="./ProteinAgent/">Demo</a>
-              </div>
-            </article>
-
-            <article class="project-card">
-              <div class="project-card__top">
-                <h3 class="project-card__title">Github Profile</h3>
-                <span class="project-card__lang">TS</span>
-              </div>
-              <p class="project-card__desc">GitHub Profile Card 生成器，支援語言圖示與統計。</p>
-              <div class="project-card__links">
-                <a class="chip" href="https://github.com/ConnectionOuOb/GithubProfile" target="_blank" rel="noopener">GitHub</a>
-              </div>
-            </article>
-
-            <article class="project-card">
-              <div class="project-card__top">
-                <h3 class="project-card__title">Blank App Codebase</h3>
-                <span class="project-card__lang">Go + Flutter</span>
-              </div>
-              <p class="project-card__desc">基於 Golang 後端與 Flutter 前端的應用開發骨架。</p>
-              <div class="project-card__links">
-                <a class="chip" href="https://github.com/ConnectionOuOb/Blank-App-Codebase" target="_blank" rel="noopener">GitHub</a>
-              </div>
-            </article>
-
-            <article class="project-card">
-              <div class="project-card__top">
-                <h3 class="project-card__title">Video Tool</h3>
-                <span class="project-card__lang">Dart</span>
-              </div>
-              <p class="project-card__desc">基於 FFMPEG 的影片剪輯 GUI 工具。</p>
-              <div class="project-card__links">
-                <a class="chip" href="https://github.com/ConnectionOuOb/Video-Tool" target="_blank" rel="noopener">GitHub</a>
-              </div>
-            </article>
-          </div>
-        </section>
-
-        <!-- 經典圖譜 -->
-        <section class="tab-panel" data-panel="classics" role="tabpanel" hidden>
-          <div class="project-grid">
-            <article class="project-card">
-              <div class="project-card__top">
-                <h3 class="project-card__title">莊子通覽圖</h3>
-                <span class="project-card__lang">Dart</span>
-              </div>
-              <p class="project-card__desc">莊子篇章互動圖譜導覽。</p>
-              <div class="project-card__links">
-                <a class="chip" href="https://github.com/ConnectionOuOb/Zhuangzi" target="_blank" rel="noopener">GitHub</a>
-                <a class="chip" href="./zhuangzi/">Demo</a>
-              </div>
-            </article>
-
-            <article class="project-card">
-              <div class="project-card__top">
-                <h3 class="project-card__title">易方陣</h3>
-                <span class="project-card__lang">Dart</span>
-              </div>
-              <p class="project-card__desc">易經方陣互動視覺化。</p>
-              <div class="project-card__links">
-                <a class="chip" href="https://github.com/ConnectionOuOb/YiFangJhen" target="_blank" rel="noopener">GitHub</a>
-                <a class="chip" href="./YiFangJhen/">Demo</a>
-              </div>
-            </article>
-
-            <article class="project-card">
-              <div class="project-card__top">
-                <h3 class="project-card__title">道德經通覽圖</h3>
-                <span class="project-card__lang">C++</span>
-              </div>
-              <p class="project-card__desc">老子道德經全文圖譜導覽。</p>
-              <div class="project-card__links">
-                <a class="chip" href="https://github.com/ConnectionOuOb/Laozi" target="_blank" rel="noopener">GitHub</a>
-                <a class="chip" href="./Laozi/">Demo</a>
-              </div>
-            </article>
-
-            <article class="project-card">
-              <div class="project-card__top">
-                <h3 class="project-card__title">論語全覽圖</h3>
-                <span class="project-card__lang">C++</span>
-              </div>
-              <p class="project-card__desc">論語篇章結構互動地圖。</p>
-              <div class="project-card__links">
-                <a class="chip" href="https://github.com/ConnectionOuOb/TheAnalects" target="_blank" rel="noopener">GitHub</a>
-                <a class="chip" href="./TheAnalects/">Demo</a>
-              </div>
-            </article>
-
-            <article class="project-card">
-              <div class="project-card__top">
-                <h3 class="project-card__title">孟子全覽圖</h3>
-                <span class="project-card__lang">C++</span>
-              </div>
-              <p class="project-card__desc">孟子思想篇章圖譜。</p>
-              <div class="project-card__links">
-                <a class="chip" href="https://github.com/ConnectionOuOb/Mencius" target="_blank" rel="noopener">GitHub</a>
-                <a class="chip" href="./Mencius/">Demo</a>
-              </div>
-            </article>
-
-            <article class="project-card">
-              <div class="project-card__top">
-                <h3 class="project-card__title">茶、易經</h3>
-                <span class="project-card__lang">Dart</span>
-              </div>
-              <p class="project-card__desc">茶文化與易經卦象的互動體驗。</p>
-              <div class="project-card__links">
-                <a class="chip" href="https://github.com/ConnectionOuOb/TeaHexagram" target="_blank" rel="noopener">GitHub</a>
-                <a class="chip" href="./TeaHexagram/">Demo</a>
-              </div>
-            </article>
-          </div>
-        </section>
-
-        <!-- 工具與研究 -->
-        <section class="tab-panel" data-panel="tools" role="tabpanel" hidden>
-          <div class="project-grid">
-            <article class="project-card">
-              <div class="project-card__top">
-                <h3 class="project-card__title">Text Classifier</h3>
-                <span class="project-card__lang">Python</span>
-              </div>
-              <p class="project-card__desc">NLP 文字分類器實驗專案。</p>
-              <div class="project-card__links">
-                <a class="chip" href="https://github.com/ConnectionOuOb/Text_Classifier" target="_blank" rel="noopener">GitHub</a>
-              </div>
-            </article>
-
-            <article class="project-card">
-              <div class="project-card__top">
-                <h3 class="project-card__title">ScanUbuntu</h3>
-                <span class="project-card__lang">Shell</span>
-              </div>
-              <p class="project-card__desc">Ubuntu 伺服器安全掃描與防護工具。</p>
-              <div class="project-card__links">
-                <a class="chip" href="https://github.com/ConnectionOuOb/ScanUbuntu" target="_blank" rel="noopener">GitHub</a>
-              </div>
-            </article>
-
-            <article class="project-card">
-              <div class="project-card__top">
-                <h3 class="project-card__title">Translation Server</h3>
-                <span class="project-card__lang">Python</span>
-              </div>
-              <p class="project-card__desc">基於 NLLB-200 的 FastAPI 翻譯服務。</p>
-              <div class="project-card__links">
-                <a class="chip" href="https://github.com/ConnectionOuOb/TranslationServer" target="_blank" rel="noopener">GitHub</a>
-              </div>
-            </article>
-
-            <article class="project-card">
-              <div class="project-card__top">
-                <h3 class="project-card__title">Random String Detection</h3>
-                <span class="project-card__lang">Python</span>
-              </div>
-              <p class="project-card__desc">LLM tokenizer 隨機字串偵測研究。</p>
-              <div class="project-card__links">
-                <a class="chip" href="https://github.com/ConnectionOuOb/RandomStringDetection" target="_blank" rel="noopener">GitHub</a>
-              </div>
-            </article>
-
-            <article class="project-card">
-              <div class="project-card__top">
-                <h3 class="project-card__title">PDF Viewer</h3>
-                <span class="project-card__lang">C++</span>
-              </div>
-              <p class="project-card__desc">輕量 PDF 檢視器。</p>
-              <div class="project-card__links">
-                <a class="chip" href="https://github.com/ConnectionOuOb/PDF_Viewer" target="_blank" rel="noopener">GitHub</a>
-              </div>
-            </article>
-
-            <article class="project-card">
-              <div class="project-card__top">
-                <h3 class="project-card__title">Exchange Rate Bot</h3>
-                <span class="project-card__lang">Python</span>
-              </div>
-              <p class="project-card__desc">匯率查詢機器人。</p>
-              <div class="project-card__links">
-                <a class="chip" href="https://github.com/ConnectionOuOb/ExchangeRateBot" target="_blank" rel="noopener">GitHub</a>
-              </div>
-            </article>
-
-            <article class="project-card">
-              <div class="project-card__top">
-                <h3 class="project-card__title">gRPC Golang-Python</h3>
-                <span class="project-card__lang">Python</span>
-              </div>
-              <p class="project-card__desc">Golang 與 Python 之間的 gRPC 通訊範例。</p>
-              <div class="project-card__links">
-                <a class="chip" href="https://github.com/ConnectionOuOb/gRPC_Golang-Python" target="_blank" rel="noopener">GitHub</a>
-              </div>
-            </article>
-
-            <article class="project-card">
-              <div class="project-card__top">
-                <h3 class="project-card__title">Share Notebook</h3>
-                <span class="project-card__lang">Notes</span>
-              </div>
-              <p class="project-card__desc">個人學習筆記與知識分享。</p>
-              <div class="project-card__links">
-                <a class="chip" href="https://github.com/ConnectionOuOb/Share-Notebook" target="_blank" rel="noopener">GitHub</a>
-              </div>
-            </article>
-          </div>
-        </section>
-
-        <!-- 競賽作品 -->
-        <section class="tab-panel" data-panel="competition" role="tabpanel" hidden>
-          <div class="project-grid">
-            <article class="project-card">
-              <div class="project-card__top">
-                <h3 class="project-card__title">NTHU Course Finder</h3>
-                <span class="project-card__lang">Flutter</span>
-              </div>
-              <p class="project-card__desc">清大 Campus as a Living Lab (CLL) 競賽作品 — 課程探索與規劃工具。</p>
-              <div class="project-card__links">
-                <span class="chip chip--muted">原始碼不公開</span>
-                <a class="chip" href="./NTHU-CourseFinder/">Demo</a>
-              </div>
-            </article>
-          </div>
-        </section>
-
-        <!-- 外部連結 -->
-        <section class="tab-panel" data-panel="links" role="tabpanel" hidden>
-          <div class="link-list">
-            <a class="link-item" href="https://github.com/ConnectionOuOb" target="_blank" rel="noopener">
-              <span class="link-item__icon" aria-hidden="true">🐙</span>
-              <div class="link-item__text">
-                <p class="link-item__title">GitHub</p>
-                <p class="link-item__desc">@ConnectionOuOb — 41 repos</p>
-              </div>
-            </a>
-            <a class="link-item" href="https://buymeacoffee.com/connection" target="_blank" rel="noopener">
-              <span class="link-item__icon" aria-hidden="true">☕</span>
-              <div class="link-item__text">
-                <p class="link-item__title">Buy Me a Coffee</p>
-                <p class="link-item__desc">支持開源與創作</p>
-              </div>
-            </a>
-            <a class="link-item" href="https://github.com/ConGaAI" target="_blank" rel="noopener">
-              <span class="link-item__icon" aria-hidden="true">🤖</span>
-              <div class="link-item__text">
-                <p class="link-item__title">ConGaAI</p>
-                <p class="link-item__desc">AI 相關開源組織</p>
-              </div>
-            </a>
-            <a class="link-item" href="https://github.com/NYCU-10lab" target="_blank" rel="noopener">
-              <span class="link-item__icon" aria-hidden="true">🧪</span>
-              <div class="link-item__text">
-                <p class="link-item__title">NYCU-10lab</p>
-                <p class="link-item__desc">陽明交大實驗室組織</p>
-              </div>
-            </a>
-            <a class="link-item" href="https://nycu-esports.blogspot.com/" target="_blank" rel="noopener">
-              <span class="link-item__icon" aria-hidden="true">🎮</span>
-              <div class="link-item__text">
-                <p class="link-item__title">陽明交大電競社</p>
-                <p class="link-item__desc">NYCU Esports 官方部落格</p>
-              </div>
-            </a>
-            <a class="link-item" href="https://nycu-tce.github.io/" target="_blank" rel="noopener">
-              <span class="link-item__icon" aria-hidden="true">📚</span>
-              <div class="link-item__text">
-                <p class="link-item__title">NYCU-TCE</p>
-                <p class="link-item__desc">委託教材與教學資源</p>
-              </div>
-            </a>
-          </div>
-        </section>
-      </div>
-    </main>
-  </div>
-
-  <button class="menu-toggle glass-panel" id="menu-toggle" type="button" aria-label="開啟選單">☰</button>
-
   <script src="./assets/app.js" defer></script>
-</body>
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="skip">跳到主要內容</a>
 
+  <header class="site-header">
+    <div class="site-header__inner">
+      <a class="brand" href="./">
+        <span class="brand__mark" aria-hidden="true">C</span>
+        <span class="brand__text">
+          <span class="brand__name">Connection Lee</span>
+          <span class="brand__meta">NYCU DBT → NYCU IBSB · Lionic Corp. · Hsinchu</span>
+        </span>
+      </a>
+      <div class="header-actions">
+        <button class="icon-btn" id="lang-toggle" type="button" aria-label="Switch to English">EN</button>
+        <button class="icon-btn" id="theme-toggle" type="button" aria-pressed="false" aria-label="切換至暗色模式" data-i18n-aria="themeToDark">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 18a6 6 0 1 1 0-12 6 6 0 0 1 0 12Zm0-16h1v3h-2V2h1Zm0 17h1v3h-2v-3h1ZM2 11h3v2H2v-2Zm17 0h3v2h-3v-2ZM4.2 4.2l2.1 2.1-1.4 1.4-2.1-2.1 1.4-1.4Zm13.5 13.5 2.1 2.1-1.4 1.4-2.1-2.1 1.4-1.4ZM19.8 4.2l1.4 1.4-2.1 2.1-1.4-1.4 2.1-2.1ZM6.3 17.7l1.4 1.4-2.1 2.1-1.4-1.4 2.1-2.1Z"/></svg>
+        </button>
+        <button class="icon-btn menu-toggle" id="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="開啟選單" data-i18n-aria="openMenu">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 7h16v2H4V7Zm0 4h16v2H4v-2Zm0 4h16v2H4v-2Z"/></svg>
+        </button>
+      </div>
+    </div>
+    <nav class="site-nav" id="site-nav" aria-label="專案分類" data-i18n-aria="navLabel">
+      <div class="site-nav__inner" role="tablist">
+        <button class="nav-tab is-active" role="tab" id="tab-personal" data-tab="personal" aria-controls="panel-personal" aria-selected="true" data-i18n="tabPersonal">個人專案</button>
+        <button class="nav-tab" role="tab" id="tab-classics" data-tab="classics" aria-controls="panel-classics" aria-selected="false" tabindex="-1" data-i18n="tabClassics">經典圖譜</button>
+        <button class="nav-tab" role="tab" id="tab-tools" data-tab="tools" aria-controls="panel-tools" aria-selected="false" tabindex="-1" data-i18n="tabTools">工具與研究</button>
+        <button class="nav-tab" role="tab" id="tab-competition" data-tab="competition" aria-controls="panel-competition" aria-selected="false" tabindex="-1" data-i18n="tabCompetition">競賽作品</button>
+        <button class="nav-tab" role="tab" id="tab-links" data-tab="links" aria-controls="panel-links" aria-selected="false" tabindex="-1" data-i18n="tabLinks">外部連結</button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main" class="main">
+    <header class="panel-header">
+      <p class="panel-header__eyebrow" id="panel-eyebrow">Projects</p>
+      <h1 class="panel-header__title" id="panel-title">個人專案</h1>
+      <p class="panel-header__desc" id="panel-desc">分子視覺化、履歷生成、蛋白質代理等原創應用與工具。</p>
+    </header>
+
+    <section class="tab-panel is-active" id="panel-personal" data-panel="personal" role="tabpanel" aria-labelledby="tab-personal">
+      <div class="project-grid">
+        <article class="project-card">
+          <div class="project-card__top">
+            <h2 class="project-card__title">Flutter Molecule</h2>
+            <span class="project-card__lang">Dart</span>
+          </div>
+          <p class="project-card__desc" data-i18n="descFlutterMol">以 Flutter 打造的蛋白質／分子結構 3D 檢視器。</p>
+          <div class="project-card__links">
+            <a class="chip" href="https://github.com/ConnectionOuOb/FlutterMol" target="_blank" rel="noopener noreferrer">GitHub</a>
+            <a class="chip chip--primary" href="./FlutterMol/" data-i18n="demo">Demo</a>
+          </div>
+        </article>
+        <article class="project-card">
+          <div class="project-card__top">
+            <h2 class="project-card__title">Resume Generator</h2>
+            <span class="project-card__lang">JS</span>
+          </div>
+          <p class="project-card__desc" data-i18n="descResume">自動化生成履歷的 Web 工具。</p>
+          <div class="project-card__links">
+            <a class="chip" href="https://github.com/ConnectionOuOb/Resume_Generator" target="_blank" rel="noopener noreferrer">GitHub</a>
+            <a class="chip chip--primary" href="./resume-generator/" data-i18n="demo">Demo</a>
+          </div>
+        </article>
+        <article class="project-card">
+          <div class="project-card__top">
+            <h2 class="project-card__title">Protein Agent</h2>
+            <span class="project-card__lang">Flutter</span>
+          </div>
+          <p class="project-card__desc" data-i18n="descProtein">蛋白質結構分析與互動代理應用。</p>
+          <div class="project-card__links">
+            <a class="chip" href="https://github.com/ConnectionOuOb/ProteinAgent" target="_blank" rel="noopener noreferrer">GitHub</a>
+            <a class="chip chip--primary" href="./ProteinAgent/" data-i18n="demo">Demo</a>
+          </div>
+        </article>
+        <article class="project-card">
+          <div class="project-card__top">
+            <h2 class="project-card__title">Github Profile</h2>
+            <span class="project-card__lang">TS</span>
+          </div>
+          <p class="project-card__desc" data-i18n="descProfile">GitHub Profile Card 產生器，支援語言圖示與統計。</p>
+          <div class="project-card__links">
+            <a class="chip" href="https://github.com/ConnectionOuOb/GithubProfile" target="_blank" rel="noopener noreferrer">GitHub</a>
+          </div>
+        </article>
+        <article class="project-card">
+          <div class="project-card__top">
+            <h2 class="project-card__title">Blank App Codebase</h2>
+            <span class="project-card__lang">Go + Flutter</span>
+          </div>
+          <p class="project-card__desc" data-i18n="descBlank">基於 Golang 後端與 Flutter 前端的應用開發骨架。</p>
+          <div class="project-card__links">
+            <a class="chip" href="https://github.com/ConnectionOuOb/Blank-App-Codebase" target="_blank" rel="noopener noreferrer">GitHub</a>
+          </div>
+        </article>
+        <article class="project-card">
+          <div class="project-card__top">
+            <h2 class="project-card__title">Video Tool</h2>
+            <span class="project-card__lang">Dart</span>
+          </div>
+          <p class="project-card__desc" data-i18n="descVideo">基於 FFmpeg 的影片剪輯 GUI 工具。</p>
+          <div class="project-card__links">
+            <a class="chip" href="https://github.com/ConnectionOuOb/Video-Tool" target="_blank" rel="noopener noreferrer">GitHub</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="tab-panel" id="panel-classics" data-panel="classics" role="tabpanel" aria-labelledby="tab-classics" hidden>
+      <div class="project-grid">
+        <article class="project-card">
+          <div class="project-card__top">
+            <h2 class="project-card__title">莊子通覽圖</h2>
+            <span class="project-card__lang">Dart</span>
+          </div>
+          <p class="project-card__desc" data-i18n="descZhuangzi">莊子篇章互動圖譜導覽。</p>
+          <div class="project-card__links">
+            <a class="chip" href="https://github.com/ConnectionOuOb/Zhuangzi" target="_blank" rel="noopener noreferrer">GitHub</a>
+            <a class="chip chip--primary" href="./zhuangzi/" data-i18n="demo">Demo</a>
+          </div>
+        </article>
+        <article class="project-card">
+          <div class="project-card__top">
+            <h2 class="project-card__title">易方陣</h2>
+            <span class="project-card__lang">Dart</span>
+          </div>
+          <p class="project-card__desc" data-i18n="descYiFang">易經方陣互動視覺化。</p>
+          <div class="project-card__links">
+            <a class="chip" href="https://github.com/ConnectionOuOb/YiFangJhen" target="_blank" rel="noopener noreferrer">GitHub</a>
+            <a class="chip chip--primary" href="./YiFangJhen/" data-i18n="demo">Demo</a>
+          </div>
+        </article>
+        <article class="project-card">
+          <div class="project-card__top">
+            <h2 class="project-card__title">道德經通覽圖</h2>
+            <span class="project-card__lang">C++</span>
+          </div>
+          <p class="project-card__desc" data-i18n="descLaozi">老子道德經全文圖譜導覽。</p>
+          <div class="project-card__links">
+            <a class="chip" href="https://github.com/ConnectionOuOb/Laozi" target="_blank" rel="noopener noreferrer">GitHub</a>
+            <a class="chip chip--primary" href="./Laozi/" data-i18n="demo">Demo</a>
+          </div>
+        </article>
+        <article class="project-card">
+          <div class="project-card__top">
+            <h2 class="project-card__title">論語全覽圖</h2>
+            <span class="project-card__lang">C++</span>
+          </div>
+          <p class="project-card__desc" data-i18n="descAnalects">論語篇章結構互動地圖。</p>
+          <div class="project-card__links">
+            <a class="chip" href="https://github.com/ConnectionOuOb/TheAnalects" target="_blank" rel="noopener noreferrer">GitHub</a>
+            <a class="chip chip--primary" href="./TheAnalects/" data-i18n="demo">Demo</a>
+          </div>
+        </article>
+        <article class="project-card">
+          <div class="project-card__top">
+            <h2 class="project-card__title">孟子全覽圖</h2>
+            <span class="project-card__lang">C++</span>
+          </div>
+          <p class="project-card__desc" data-i18n="descMencius">孟子思想篇章圖譜。</p>
+          <div class="project-card__links">
+            <a class="chip" href="https://github.com/ConnectionOuOb/Mencius" target="_blank" rel="noopener noreferrer">GitHub</a>
+            <a class="chip chip--primary" href="./Mencius/" data-i18n="demo">Demo</a>
+          </div>
+        </article>
+        <article class="project-card">
+          <div class="project-card__top">
+            <h2 class="project-card__title">茶、易經</h2>
+            <span class="project-card__lang">Dart</span>
+          </div>
+          <p class="project-card__desc" data-i18n="descTea">茶文化與易經卦象的互動體驗。</p>
+          <div class="project-card__links">
+            <a class="chip" href="https://github.com/ConnectionOuOb/TeaHexagram" target="_blank" rel="noopener noreferrer">GitHub</a>
+            <a class="chip chip--primary" href="./TeaHexagram/" data-i18n="demo">Demo</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="tab-panel" id="panel-tools" data-panel="tools" role="tabpanel" aria-labelledby="tab-tools" hidden>
+      <div class="project-grid">
+        <article class="project-card">
+          <div class="project-card__top">
+            <h2 class="project-card__title">Text Classifier</h2>
+            <span class="project-card__lang">Python</span>
+          </div>
+          <p class="project-card__desc" data-i18n="descClassifier">NLP 文字分類器實驗專案。</p>
+          <div class="project-card__links">
+            <a class="chip" href="https://github.com/ConnectionOuOb/Text_Classifier" target="_blank" rel="noopener noreferrer">GitHub</a>
+          </div>
+        </article>
+        <article class="project-card">
+          <div class="project-card__top">
+            <h2 class="project-card__title">ScanUbuntu</h2>
+            <span class="project-card__lang">Shell</span>
+          </div>
+          <p class="project-card__desc" data-i18n="descScan">Ubuntu 伺服器安全掃描與防護工具。</p>
+          <div class="project-card__links">
+            <a class="chip" href="https://github.com/ConnectionOuOb/ScanUbuntu" target="_blank" rel="noopener noreferrer">GitHub</a>
+          </div>
+        </article>
+        <article class="project-card">
+          <div class="project-card__top">
+            <h2 class="project-card__title">Translation Server</h2>
+            <span class="project-card__lang">Python</span>
+          </div>
+          <p class="project-card__desc" data-i18n="descTranslate">基於 NLLB-200 的 FastAPI 翻譯服務。</p>
+          <div class="project-card__links">
+            <a class="chip" href="https://github.com/ConnectionOuOb/TranslationServer" target="_blank" rel="noopener noreferrer">GitHub</a>
+          </div>
+        </article>
+        <article class="project-card">
+          <div class="project-card__top">
+            <h2 class="project-card__title">Random String Detection</h2>
+            <span class="project-card__lang">Python</span>
+          </div>
+          <p class="project-card__desc" data-i18n="descRandom">LLM tokenizer 隨機字串偵測研究。</p>
+          <div class="project-card__links">
+            <a class="chip" href="https://github.com/ConnectionOuOb/RandomStringDetection" target="_blank" rel="noopener noreferrer">GitHub</a>
+          </div>
+        </article>
+        <article class="project-card">
+          <div class="project-card__top">
+            <h2 class="project-card__title">PDF Viewer</h2>
+            <span class="project-card__lang">C++</span>
+          </div>
+          <p class="project-card__desc" data-i18n="descPdf">輕量 PDF 檢視器。</p>
+          <div class="project-card__links">
+            <a class="chip" href="https://github.com/ConnectionOuOb/PDF_Viewer" target="_blank" rel="noopener noreferrer">GitHub</a>
+          </div>
+        </article>
+        <article class="project-card">
+          <div class="project-card__top">
+            <h2 class="project-card__title">Exchange Rate Bot</h2>
+            <span class="project-card__lang">Python</span>
+          </div>
+          <p class="project-card__desc" data-i18n="descFx">匯率查詢機器人。</p>
+          <div class="project-card__links">
+            <a class="chip" href="https://github.com/ConnectionOuOb/ExchangeRateBot" target="_blank" rel="noopener noreferrer">GitHub</a>
+          </div>
+        </article>
+        <article class="project-card">
+          <div class="project-card__top">
+            <h2 class="project-card__title">gRPC Golang-Python</h2>
+            <span class="project-card__lang">Python</span>
+          </div>
+          <p class="project-card__desc" data-i18n="descGrpc">Golang 與 Python 之間的 gRPC 通訊範例。</p>
+          <div class="project-card__links">
+            <a class="chip" href="https://github.com/ConnectionOuOb/gRPC_Golang-Python" target="_blank" rel="noopener noreferrer">GitHub</a>
+          </div>
+        </article>
+        <article class="project-card">
+          <div class="project-card__top">
+            <h2 class="project-card__title">Share Notebook</h2>
+            <span class="project-card__lang">Notes</span>
+          </div>
+          <p class="project-card__desc" data-i18n="descNotes">個人學習筆記與知識分享。</p>
+          <div class="project-card__links">
+            <a class="chip" href="https://github.com/ConnectionOuOb/Share-Notebook" target="_blank" rel="noopener noreferrer">GitHub</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="tab-panel" id="panel-competition" data-panel="competition" role="tabpanel" aria-labelledby="tab-competition" hidden>
+      <div class="project-grid">
+        <article class="project-card">
+          <div class="project-card__top">
+            <h2 class="project-card__title">NTHU Course Finder</h2>
+            <span class="project-card__lang">Flutter</span>
+          </div>
+          <p class="project-card__desc" data-i18n="descNthu">清大 Campus as a Living Lab (CLL) 競賽作品 — 課程探索與規劃工具。</p>
+          <div class="project-card__links">
+            <span class="chip chip--muted" data-i18n="privateSource">原始碼不公開</span>
+            <a class="chip chip--primary" href="./NTHU-CourseFinder/" data-i18n="demo">Demo</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="tab-panel" id="panel-links" data-panel="links" role="tabpanel" aria-labelledby="tab-links" hidden>
+      <div class="link-list">
+        <a class="link-item" href="https://github.com/ConnectionOuOb" target="_blank" rel="noopener noreferrer">
+          <span class="link-item__icon" aria-hidden="true">
+            <svg class="icon" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-3.2 19.5c.5.1.7-.2.7-.5v-1.7c-2.8.6-3.4-1.2-3.4-1.2-.4-1.1-1.1-1.4-1.1-1.4-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.5 2.3 1.1 2.9.8.1-.7.4-1.1.6-1.4-2.2-.2-4.6-1.1-4.6-5 0-1.1.4-2 1-2.7-.1-.3-.4-1.3.1-2.7 0 0 .8-.3 2.8 1a9.6 9.6 0 0 1 5 0c2-1.3 2.8-1 2.8-1 .5 1.4.2 2.4.1 2.7.6.7 1 1.6 1 2.7 0 3.9-2.3 4.8-4.6 5 .4.3.7.9.7 1.9v2.8c0 .3.2.6.7.5A10 10 0 0 0 12 2Z"/></svg>
+          </span>
+          <div>
+            <p class="link-item__title">GitHub</p>
+            <p class="link-item__desc">@ConnectionOuOb</p>
+          </div>
+        </a>
+        <a class="link-item" href="https://buymeacoffee.com/connection" target="_blank" rel="noopener noreferrer">
+          <span class="link-item__icon" aria-hidden="true">
+            <svg class="icon" viewBox="0 0 24 24"><path fill="currentColor" d="M6 4h11a3 3 0 0 1 0 6h-1v6a4 4 0 0 1-4 4H9a4 4 0 0 1-4-4V4Zm11 2v2h1a1 1 0 0 0 0-2h-1ZM8 20h8v2H8v-2Z"/></svg>
+          </span>
+          <div>
+            <p class="link-item__title">Buy Me a Coffee</p>
+            <p class="link-item__desc" data-i18n="linkCoffee">支持開源與創作</p>
+          </div>
+        </a>
+        <a class="link-item" href="https://github.com/ConGa-AI" target="_blank" rel="noopener noreferrer">
+          <span class="link-item__icon" aria-hidden="true">
+            <svg class="icon" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2 4 6v6c0 5 3.4 9.4 8 10 4.6-.6 8-5 8-10V6l-8-4Zm0 4.2 5.5 2.7v3.6c0 3.5-2.2 6.7-5.5 7.4-3.3-.7-5.5-3.9-5.5-7.4V8.9L12 6.2Z"/></svg>
+          </span>
+          <div>
+            <p class="link-item__title">ConGa-AI</p>
+            <p class="link-item__desc" data-i18n="linkConga">AI 相關開源組織</p>
+          </div>
+        </a>
+        <a class="link-item" href="https://github.com/NYCU-10lab" target="_blank" rel="noopener noreferrer">
+          <span class="link-item__icon" aria-hidden="true">
+            <svg class="icon" viewBox="0 0 24 24"><path fill="currentColor" d="M9 3h6v2h3v4.1A7 7 0 0 1 13 21h-2a7 7 0 0 1-5-11.9V5h3V3Zm1 6.2A5 5 0 0 0 11 19h2a5 5 0 0 0 1-9.8V7h-4v2.2Z"/></svg>
+          </span>
+          <div>
+            <p class="link-item__title">NYCU-10lab</p>
+            <p class="link-item__desc" data-i18n="linkLab">陽明交大實驗室組織</p>
+          </div>
+        </a>
+        <a class="link-item" href="https://nycu-esports.blogspot.com/" target="_blank" rel="noopener noreferrer">
+          <span class="link-item__icon" aria-hidden="true">
+            <svg class="icon" viewBox="0 0 24 24"><path fill="currentColor" d="M7 8h10a5 5 0 0 1 0 10h-1.2l-1.3-2H9.5L8.2 18H7A5 5 0 0 1 7 8Zm1 3v2H6v2h2v2h2v-2h2v-2h-2v-2H8Zm8.5.5a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3Zm2.5 2a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3Z"/></svg>
+          </span>
+          <div>
+            <p class="link-item__title" data-i18n="linkEsports">陽明交大電競社</p>
+            <p class="link-item__desc" data-i18n="linkEsportsDesc">NYCU Esports 官方部落格</p>
+          </div>
+        </a>
+        <a class="link-item" href="https://nycu-tce.github.io/" target="_blank" rel="noopener noreferrer">
+          <span class="link-item__icon" aria-hidden="true">
+            <svg class="icon" viewBox="0 0 24 24"><path fill="currentColor" d="M6 4h9l5 5v11a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2Zm8 1.5V10h4.5L14 5.5ZM8 13h8v2H8v-2Zm0 4h8v2H8v-2Z"/></svg>
+          </span>
+          <div>
+            <p class="link-item__title">NYCU-TCE</p>
+            <p class="link-item__desc" data-i18n="linkTce">委託教材與教學資源</p>
+          </div>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p data-i18n="footer">ConnectionOuOb · GitHub Pages</p>
+  </footer>
+</body>
 </html>
