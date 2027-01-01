@@ -1,11 +1,11 @@
 {
-    "name": "fluttermol",
-    "short_name": "fluttermol",
+    "name": "Flutter Molecule",
+    "short_name": "FlutterMol",
     "start_url": ".",
     "display": "standalone",
     "background_color": "#0175C2",
     "theme_color": "#0175C2",
-    "description": "A portein structure viewer written by Flutter framwork",
+    "description": "A protein structure viewer written with the Flutter framework",
     "orientation": "portrait-primary",
     "prefer_related_applications": false,
     "icons": [
