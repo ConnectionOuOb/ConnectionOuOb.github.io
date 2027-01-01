@@ -68,7 +68,7 @@ else {
 }
 $("eye").addEventListener("click", e => {
   const on = pw.type === "password"; pw.type = on ? "text" : "password";
-  e.currentTarget.setAttribute("aria-pressed", on); e.currentTarget.textContent = on ? "隱藏" : "顯示";
+  e.currentTarget.setAttribute("aria-pressed", on); e.currentTarget.setAttribute("aria-label", on ? "隱藏密碼" : "顯示密碼"); e.currentTarget.textContent = on ? "隱藏" : "顯示";
 });
 pw.addEventListener("input", () => { pw.removeAttribute("aria-invalid"); say(""); });
 let busy = false;
