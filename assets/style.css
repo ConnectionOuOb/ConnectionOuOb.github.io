@@ -43,6 +43,7 @@
 
 html {
   scroll-behavior: smooth;
+  scroll-padding-top: calc(var(--header-h) + 4.5rem);
 }
 
 body {
@@ -295,6 +296,17 @@ body {
   background: var(--color-accent);
   border-color: var(--color-accent);
   color: var(--color-accent-fg);
+}
+
+.chip:hover,
+.nav-tab:hover,
+.icon-btn:hover,
+.link-item:hover {
+  border-color: var(--color-fg);
+}
+
+.chip--primary:hover {
+  filter: brightness(0.95);
 }
 
 .chip--muted {
